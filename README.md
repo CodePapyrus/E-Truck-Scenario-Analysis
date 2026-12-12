@@ -48,10 +48,10 @@ The script iterates over a range of parameter values (e.g., time windows, vehicl
 ### Step 4: Visualization of Results
 Run any of the plotting scripts to generate figures from the sensitivity analysis summary:
 ```r
-source("code4forFig6.R")
-source("code4forFig7A.R")
+source("code4forFig3.R")
+source("code4forFig4A.R")
 ...
-source("code4forFig11.R")
+source("code4forFig8.R")
 ```
 Each script produces a specific plot (e.g., parameter vs. total distance, parameter vs. computational time). Modify the scripts if you need to customize the appearance or select different parameters.
 
@@ -61,14 +61,14 @@ Each script produces a specific plot (e.g., parameter vs. total distance, parame
 | `code1.R`  | Data cleaning and preprocessing |
 | `code2.R`  | Path planning for customer groups |
 | `code3.R`  | Sensitivity analysis with parameter variation |
-| `code4forFig6.R`  | Plot: [Comparison of Algorithm Results] |
-| `code4forFig7A.R`  | Plot: [Comparison of carbon emissions under different proportions of BETs] |
-| `code4forFig7B.R`  | Plot: [Comparison of cargo damage under different proportion of BETs] |
-| `code4forFig7C.R`  | Plot: [Total cost comparison under different proportion of BETs] |
-| `code4forFig8.R` | Plot: [The impact of different outsourcing ratio on total transportation cost] |
-| `code4forFig9.R` | Plot: [Comparison of different loading capacities] |
-| `code4forFig10.R` | Plot: [Comparison of different mileage durations] |
-| `code4forFig11.R` | Plot: [Comparison of different cargo failure rates] |
+| `code4forFig3.R`  | Plot: [Comparison of Algorithm Results] |
+| `code4forFig4A.R`  | Plot: [Comparison of carbon emissions under different proportions of BETs] |
+| `code4forFig4B.R`  | Plot: [Comparison of cargo damage under different proportion of BETs] |
+| `code4forFig4C.R`  | Plot: [Total cost comparison under different proportion of BETs] |
+| `code4forFig5.R` | Plot: [The impact of different outsourcing ratio on total transportation cost] |
+| `code4forFig6.R` | Plot: [Comparison of different loading capacities] |
+| `code4forFig7.R` | Plot: [Comparison of different mileage durations] |
+| `code4forFig8.R` | Plot: [Comparison of different cargo failure rates] |
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
